@@ -1,0 +1,118 @@
+
+:root{
+  --primary-1: #11ca1a;
+  --primary-2: #198754;
+  --primary-3: #00c2ff;
+  --text-1: #0b1220;
+  --muted: #6b7280;
+}
+
+html, body{ height: 100%; }
+body{
+  color: var(--text-1);
+  background: #f7f8fc;
+  font-family: IranNastaliq;
+}
+
+/* Navbar */
+.bg-gradient-primary{
+  background: linear-gradient(90deg, var(--primary-1), var(--primary-2));
+}
+.navbar .nav-link{ color: rgba(255,255,255,.85); }
+.navbar .nav-link.active{ color:#fff; font-weight:600; }
+.navbar .nav-link:hover{ color:#fff; }
+
+/* Hero */
+.hero {
+  background-image: url("https://gratisography.com/wp-content/uploads/2024/10/gratisography-foliage-face-1036x780.jpg"); /* آدرس عکس */
+  background-size: cover;      /* کل فضا رو پر می‌کنه */
+  background-position: center; /* عکس از وسط کراپ میشه */
+  background-repeat: no-repeat;
+  height: 100vh;               /* کل ارتفاع صفحه */
+  position: relative;
+}
+
+/* لایه تیره برای خوانایی متن */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5); /* نیمه‌شفاف مشکی */
+}
+
+/* برای اینکه متن زیر لایه تیره نره */
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.sub-hero{
+  min-height: 42vh;
+  background: linear-gradient(rgba(20,24,40,.55), rgba(20,24,40,.55)),
+              url('https://images.unsplash.com/photo-1496302662116-35cc4f36df92?q=80&w=2000&auto=format&fit=crop') center/cover no-repeat;
+}
+
+/* Cards */
+.card-raise{
+  border: none;
+  overflow: hidden;
+  border-radius: 1rem;
+  box-shadow: 0 .25rem 1rem rgba(0,0,0,.06);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.card-raise:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 .75rem 2rem rgba(0,0,0,.15);
+}
+.card-img-top{
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Sections */
+.section-title{
+  /*font-weight: 800;
+  letter-spacing: .2px;*/
+  font-size: xx-large;
+}
+.bg-soft{
+  /*background: linear-gradient(180deg, rgba(108, 255, 145, 0.08), rgba(0,194,255,.08));*/
+  background-color: #198754;
+  
+}
+
+/* Footer */
+.footer{
+  background: linear-gradient(90deg, var(--primary-1), var(--primary-2));
+}
+.hover-bright:hover{ color:#fff !important; }
+
+/* Forms */
+.form-control:focus{
+  border-color: var(--primary-2);
+  box-shadow: 0 0 0 .2rem rgba(166,108,255,.15);
+}
+
+/* Utilities */
+.rounded-4{ border-radius: 1rem !important; }
+
+@font-face {
+  font-family: IranNastaliq;
+  src: url("/fonts/IranNastaliq.woff2") format("woff2")
+}
+
+@font-face {
+  font-family: IranNastaliq;
+  src: url("/fonts/IranNastaliq.woff") format("woff")
+}
+
+@font-face {
+  font-family: IranNastaliq;
+  src: url("/fonts/IranNastaliq.ttf") format("ttf")
+}
+
+@font-face {
+  font-family: IranNastaliq;
+  src: url("/fonts/IranNastaliq.eot") format("eot")
+}
+
